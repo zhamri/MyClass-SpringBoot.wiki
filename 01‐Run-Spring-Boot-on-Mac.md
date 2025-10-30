@@ -73,7 +73,14 @@ If you want to run the app on another port (e.g., 9090):
 java -jar target/helloworld-0.0.1-SNAPSHOT.jar --server.port=9090
 ```
 
+## To stop the app:
+Press CTRL + C
 
+## To check if it’s running:
+Visit http://localhost:8080 or check the terminal output — you’ll see
+```bash
+Tomcat started on port(s): 8080
+```
 
 
 
